@@ -1,0 +1,12 @@
+<i class="fa-solid fa-users"></i>
+<i class="fa-solid fa-star"></i>
+<i class="fa-solid fa-camera"></i>
+<i class="fa-solid fa-magnifying-glass"></i>
+<i class="fa-solid fa-heart-pulse"></i>
+<i class="fa-solid fa-gear"></i>
+<i class="fa-solid fa-address-book"></i>
+<i class="fa-solid fa-check"></i>
+<i class="fa-solid fa-user"></i>
+<i class="fa-solid fa-bell"></i>
+<i class="fa-solid fa-plus"></i>
+<i class="fa-solid fa-xmark"></i>

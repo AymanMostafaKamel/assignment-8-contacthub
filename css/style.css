@@ -1,0 +1,353 @@
+body {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+main {
+    background-color: #F8FAFC;
+}
+
+h1 {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 32px;
+    color: #101828;
+}
+
+h1 span {
+    color: #7f22fe;
+}
+
+.nav-logo-txt p {
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 16px;
+    color: #6a7282;
+}
+
+.nav-img {
+    width: 40px;
+    height: 40px;
+}
+
+.nav-logo {
+    height: 44px;
+    width: 44px;
+    background: linear-gradient(to right bottom, #7A27FD, #5638F7);
+    box-shadow: 0 .5rem 1rem rgba(0, 0, 0, 1);
+}
+
+.btns-nav {
+    color: gray;
+    --bs-btn-border-color: transparent;
+    --bs-btn-hover-bg: #F3F4F6;
+    --bs-btn-hover-border-color: #F3F4F6;
+    --bs-btn-bg: transparent;
+    /* #364153 */
+}
+
+.mini-card {
+    border: 2px solid #F3F4F6;
+    background-color: white;
+}
+
+.mini-card div {
+    width: 48px;
+    height: 48px;
+}
+
+.total-card div:nth-of-type(1) {
+    background: linear-gradient(to right bottom, #287BFF, #1862FD);
+}
+
+.fav-card div:nth-of-type(1) {
+    background: linear-gradient(to right bottom, #ffaf00, #FF7400);
+}
+
+.em-card div:nth-of-type(1) {
+    background: linear-gradient(to right bottom, #FC1A4F, #EA0019);
+}
+
+.mini-card-h {
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 16px;
+    letter-spacing: 0.3px;
+    color: #6a7282;
+}
+
+.mini-card-n {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 32px;
+    color: #101828;
+}
+
+.title h2 {
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 36px;
+    color: #101828;
+}
+
+#navbar {
+    background-color: rgba(255, 255, 255, 0.25);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+}
+
+.contact-avatar {
+    width: 56px;
+    height: 56px;
+    background: linear-gradient(to right bottom, #00B1DF, #006AF8);
+}
+
+.contact-avatar span:nth-of-type(1) {
+    top: 0;
+    right: 0;
+    transform: translate(25%, -25%);
+    width: 20px;
+    height: 20px;
+    background-color: #FFB900;
+    border: 1px solid white;
+}
+
+.contact-avatar span:nth-of-type(2) {
+    bottom: 0;
+    right: 0;
+    transform: translate(25%, 25%);
+    width: 20px;
+    height: 20px;
+    background-color: #FF2056;
+    border: 1px solid white;
+}
+
+.contact-card .header h3 {
+    font-family: Inter, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+    color: #101828;
+}
+
+.font-14-2 {
+    font-family: Inter, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    color: #4a5565;
+}
+
+.font-14-1 {
+    font-family: Inter, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    color: #6a7282;
+}
+
+.contact-card .upper {
+    padding-inline: 16px;
+    padding-top: 16px;
+    padding-bottom: 12px;
+}
+
+.contact-card .emergency-p,
+.contact-card .family {
+    width: fit-content;
+    padding-inline: 8px;
+    padding-block: 4px;
+}
+
+.contact-card .emergency-p span {
+    color: red;
+
+}
+
+.contact-card {
+    border: 2px solid #F3F4F6;
+    background-color: white;
+}
+
+.contact-card .footer {
+    padding-block: 10px;
+    padding-inline: 16px;
+    background-color: #FAFBFC;
+}
+
+.contact-card .footer .right a:nth-of-type(1) {
+    background-color: rgb(139, 241, 139);
+    border: 2px solid green;
+}
+
+.contact-card .footer .right a:nth-of-type(1):hover {
+    border-color: #EA0019;
+}
+
+.contact-card .footer .right a:nth-of-type(2) {
+    background-color: rgb(248, 137, 248);
+    border: 2px solid purple;
+}
+
+.contact-card .footer .right a:nth-of-type(2):hover {
+    border-color: #EA0019;
+}
+
+.contact-card .footer .left button:nth-of-type(1) {
+    background-color: rgb(250, 234, 142);
+    border-color: gold;
+}
+
+.contact-card .footer .left button:nth-of-type(2) {
+    background-color: rgb(248, 166, 166);
+    border-color: red;
+}
+
+.contact-card .footer .left button:nth-of-type(3) {
+    background-color: rgb(202, 202, 202);
+    border-color: gray;
+}
+
+.contact-card .footer .left button:nth-of-type(4) {
+    background-color: rgb(241, 203, 189);
+    border-color: orange;
+}
+
+
+.card {
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 4px 18px rgba(60, 60, 120, 0.1);
+    overflow: hidden;
+    margin-bottom: 22px;
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 18px 16px;
+}
+
+.favorites .card-header {
+    background: #fff6e3;
+}
+
+.emergency .card-header {
+    background: #ffeef0;
+}
+
+.header-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    color: #fff;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.favorites .header-icon {
+    background: #ff9a00;
+}
+
+.emergency .header-icon {
+    background: #f0003c;
+}
+
+.card-header h2 {
+    margin: 0;
+    font-size: 17px;
+}
+
+.card-header p {
+    margin: 2px 0 0;
+    font-size: 12px;
+    color: #9a9bb0;
+}
+
+.list {
+    padding: 12px;
+}
+
+.contact {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 12px 8px 8px;
+    margin-bottom: 10px;
+    background: #fff;
+    border: 1px solid #ececf4;
+    border-radius: 14px;
+    text-decoration: none;
+    color: inherit;
+}
+
+.contact:last-child {
+    margin-bottom: 0;
+}
+
+.contact.urgent {
+    background: #ffeaec;
+    border-color: #f9c5cc;
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    color: #fff;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.blue {
+    background: #0a84ff;
+}
+
+.purple {
+    background: #7c3aed;
+}
+
+.pink {
+    background: #d500a6;
+}
+
+.info {
+    flex: 1;
+}
+
+.name {
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.number {
+    font-size: 12px;
+    color: #9a9bb0;
+    margin-top: 3px;
+}
+
+.call {
+    width: 30px;
+    height: 30px;
+    border-radius: 9px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+}
+
+.favorites .call {
+    background: #d3f7e3;
+    color: #0f9d58;
+}
+
+.emergency .call {
+    background: #ffdde1;
+    color: #f0003c;
+}
